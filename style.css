@@ -1,0 +1,36 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+
+:root { --primary:#d9480f; --dark:#1f2937; --light:#fff7ed; }
+* { box-sizing: border-box; }
+
+body { font-family:'Poppins',sans-serif; margin:0; background:var(--light); color:var(--dark); line-height:1.6; }
+
+header { background:var(--primary); color:#fff; text-align:center; padding:40px 20px; }
+
+nav ul { list-style:none; margin:0; padding:0; display:flex; justify-content:center; gap:20px; background:var(--dark); }
+nav a { display:block; padding:14px 18px; color:#fff; text-decoration:none; transition:0.3s; }
+nav a:hover { background:var(--primary); }
+
+main { max-width:1000px; margin:auto; padding:20px; }
+section { padding:30px 0; }
+h2 { color:var(--primary); border-bottom:2px solid var(--primary); display:inline-block; padding-bottom:4px; }
+
+#about img { border-radius:50%; width:160px; height:160px; object-fit:cover; display:block; margin:15px 0; }
+
+.cards { display:flex; gap:20px; }
+.card { flex:1; background:#fff; padding:15px; border-radius:12px; box-shadow:0 4px 10px rgba(0,0,0,0.1); transition:transform 0.3s; }
+.card:hover { transform:translateY(-6px); }
+.card img { width:100%; border-radius:8px; }
+
+form { display:flex; flex-direction:column; gap:10px; max-width:500px; }
+input, textarea { padding:10px; border:1px solid #ccc; border-radius:6px; font-family:inherit; }
+button { background:var(--primary); color:#fff; border:none; padding:12px; border-radius:6px; cursor:pointer; transition:0.3s; }
+button:hover { background:var(--dark); }
+#emailError { color:red; font-size:14px; }
+
+footer { background:var(--dark); color:#fff; text-align:center; padding:15px; }
+
+@media (max-width:600px) {
+  .cards { flex-direction:column; }
+  nav ul { flex-direction:column; gap:0; text-align:center; }
+}
